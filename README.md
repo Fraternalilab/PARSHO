@@ -362,5 +362,5 @@ parsho/
 ## License
 
 PARSHO is distributed under the MIT License. See [LICENSE](LICENSE).
-Datasets use din Parsho and their license can be found at [datasets and citations]().
+Datasets use din Parsho and their license can be found at [datasets and citations](https://doi.org/10.5281/zenodo.23055609).
 If you use PARSHO on your research we kindly ask you to cite [PARSHO]().
